@@ -91,6 +91,23 @@ main{
     align-items: center;
 }
 
+.botones{
+    display: flex;
+    gap: var(--espacio-medio);
+}
+
+.botones button{
+    background: var(--color-hover);
+    border: var(--espacio-grandes);
+    border-radius: var(--espacio-grandes);
+    padding: var(--espacio-pequeñas);
+
+}
+.botones button:hover{
+   background: var(--color-tarjeta);
+
+}
+
 
 
 
