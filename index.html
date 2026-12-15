@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Kanban</title>
+
+</head>
+<body>
+    <header>
+            <h1>Kanban</h1>
+            <div class="botones">
+                <button id="añadir">Añadir tareas</button>
+                <button id="limpiar">Limpiar Kanban</button>
+            </div>
+    </header>
+
+    <main>
+        <section class="columna" id="backlog">
+                <h2>BackLog</h2>
+                    <div class="tarjetas">
+                        <article class="tarjeta">
+                            <h3>Tarea PRUEBA</h3>
+                            <p>Descripcion</p>
+                            <div class="footer_tarjeta">
+                                <span>Joel</span>
+                                <button class="eliminar_tarea">Eliminar</button>
+                            </div>
+                        </article>
+                    </div> 
+        </section>
+
+        <section class="columna" id="to_do">
+                <h2>To do</h2>
+                    <div class="tarjetas">
+
+                    </div>
+        </section>
+
+        <section class="columna" id="doing">
+                <h2>Doing</h2>
+                    <div class="tarjetas">
+
+                    </div>
+        </section>
+
+        <section class="columna" id="done">
+                <h2>Done</h2>
+                    <div class="tarjetas">
+
+                    </div> 
+        </section>
+    </main>    
+</body>
+</html>
