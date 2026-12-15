@@ -75,6 +75,22 @@ main{
     background: var(--color-done);
 }
 
+.tarjeta{
+    display: flex;
+    flex-direction: column;
+    gap: var(--espacio-pequeñas);
+    background: var(--color-tarjeta);
+    border-radius: var(--radio-tarjeta);
+    padding: var(--espacio-pequeñas);
+    margin-top: var(--espacio-medio);
+}
+
+.footer_tarjeta{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
 
 
 
